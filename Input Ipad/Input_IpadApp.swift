@@ -11,7 +11,7 @@ import SwiftUI
 struct Input_IpadApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            DrawingView()
         }
     }
 }
